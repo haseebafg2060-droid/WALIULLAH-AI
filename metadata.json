@@ -1,0 +1,6 @@
+{
+  "name": "WALIULLAH AI",
+  "description": "Multilingual AI assistant supporting Pashto, English, Urdu, and Persian with streaming chat, document analysis, image understanding, coding, math, and writing assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
